@@ -1,0 +1,7 @@
+{
+  "name": "Copy of TravelSync - Collaborative Trip Planner",
+  "description": "A real-time collaborative travel planning application featuring AI route optimization, budget tracking, and weather integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
